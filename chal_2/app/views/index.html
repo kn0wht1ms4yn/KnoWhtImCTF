@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark">
+    <head>
+        <title>Just Sayn</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+    <body>
+        <div class="d-flex vh-100 justify-content-center align-items-center">
+            <div>
+                <div>
+                    <h1>Just Sayn</h1>
+                    <p>An app to keep track of your sayn.</p>
+                </div>
+                <div class="row">
+                    <div class="col"><a href="/register" class="link-secondary">Register</a></div>
+                    <div class="col"><a href="/login" class="link-secondary">Login</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+            <div id="myToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                    <strong class="me-auto">Error</strong>
+                    <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                <div class="toast-body" id="myToastText"></div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="/static/toast.js"></script>
+    </body>
+</html>
